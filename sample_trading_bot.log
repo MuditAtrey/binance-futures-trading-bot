@@ -1,0 +1,14 @@
+2026-06-02 15:30:29 [INFO] (logging_config.py:37) - Structured logging initialized.
+2026-06-02 15:30:29 [INFO] (client.py:36) - Server time synced. Clock offset: 180 ms
+2026-06-02 15:30:29 [INFO] (orders.py:8) - Preparing MARKET order: BUY 0.001 BTCUSDT
+2026-06-02 15:30:29 [INFO] (client.py:78) - Sending API Request: POST /fapi/v1/order - Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1780394429732, 'signature': '24eb25a864ea59b0b024ab375400bc06f9815b62258c0bc99f39c3e5ce869d9a'}
+2026-06-02 15:30:29 [INFO] (client.py:92) - API Response status: 200
+2026-06-02 15:30:29 [INFO] (client.py:99) - API Response content: {'orderId': 13797051497, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'oGGUjlsx0EAk1gvNKS3PtU', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780394429883}
+2026-06-02 15:30:29 [INFO] (cli.py:194) - CLI success output displayed for Order ID: 13797051497
+2026-06-02 15:30:33 [INFO] (logging_config.py:37) - Structured logging initialized.
+2026-06-02 15:30:33 [INFO] (client.py:36) - Server time synced. Clock offset: 68 ms
+2026-06-02 15:30:33 [INFO] (orders.py:19) - Preparing LIMIT order: SELL 0.001 BTCUSDT @ 95000.0
+2026-06-02 15:30:33 [INFO] (client.py:78) - Sending API Request: POST /fapi/v1/order - Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '95000.0', 'timeInForce': 'GTC', 'timestamp': 1780394433807, 'signature': '0b58a2b2642f8426fd34b8ff097246fbfa26dfc4723daf529f7200ab23ffbc39'}
+2026-06-02 15:30:34 [INFO] (client.py:92) - API Response status: 200
+2026-06-02 15:30:34 [INFO] (client.py:99) - API Response content: {'orderId': 13797061292, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'ltdOMkYdRGLvXZHaChZfcr', 'price': '95000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780394434043}
+2026-06-02 15:30:34 [INFO] (cli.py:194) - CLI success output displayed for Order ID: 13797061292
